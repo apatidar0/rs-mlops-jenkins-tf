@@ -1,0 +1,6 @@
+outs:
+- md5: ec4ad7df406fbc2822948dceef623d8c.dir
+  size: 10932706
+  nfiles: 2
+  hash: md5
+  path: weights

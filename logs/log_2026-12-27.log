@@ -6,3 +6,27 @@
 2026-12-27 14:38:51,618 - INFO - Large file detected Only downloading 5M rows
 2026-12-27 14:38:51,640 - INFO - Data Ingestion Completed...
 2026-12-27 14:38:51,640 - INFO - Data Ingestion DONE...
+2026-12-27 23:05:43,179 - INFO - DataProcessing Intialized
+2026-12-27 23:05:44,252 - INFO - Data loaded sucesfully for Data Processing
+2026-12-27 23:05:45,165 - INFO - Filtered users sucesfully...
+2026-12-27 23:05:47,500 - INFO - Scalind done for Processing 
+2026-12-27 23:05:47,713 - INFO - Encoding done for Users and Anime
+2026-12-27 23:05:48,246 - INFO - Data splitted sucesfullyy
+2026-12-27 23:05:48,278 - INFO - user2user_encoded saved sucesfully in processed directory
+2026-12-27 23:05:48,297 - INFO - user2user_decoded saved sucesfully in processed directory
+2026-12-27 23:05:48,359 - INFO - anim2anime_encoded saved sucesfully in processed directory
+2026-12-27 23:05:48,420 - INFO - anim2anime_decoded saved sucesfully in processed directory
+2026-12-27 23:05:54,377 - INFO - ALl the training testing data as well as rating_df is saved now..
+2026-12-27 23:06:22,484 - INFO - DF AND SYNOPSIS_Df saved sucesfullyy...
+2026-12-27 23:06:22,490 - INFO - Data Processing Pipeline Run sucesfully .... Congrats
+2026-12-27 23:06:26,222 - INFO - Model Training & COMET ML initialized..
+2026-12-27 23:06:26,405 - INFO - Data loaded sucesfully for Model Trainig
+2026-12-27 23:06:26,543 - INFO - Succesfully read the YAML file
+2026-12-27 23:06:26,543 - INFO - Loaded configuration from config.yaml
+2026-12-27 23:06:27,159 - INFO - Model created sucesfully....
+2026-12-27 23:08:37,558 - INFO - Model training Completedd.....
+2026-12-27 23:08:37,565 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-12-27 23:08:37,660 - INFO - Model saved to artifacts/model\model.h5
+2026-12-27 23:08:37,671 - INFO - Extracting weights for user_embedding
+2026-12-27 23:08:37,689 - INFO - Extracting weights for anime_embedding
+2026-12-27 23:08:37,704 - INFO - User and Anime weights saved sucesfully....
