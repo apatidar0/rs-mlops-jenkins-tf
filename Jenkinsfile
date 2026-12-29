@@ -196,7 +196,7 @@ pipeline {
                             gcloud config set project ${GCP_PROJECT}
 
                             gcloud container clusters get-credentials \
-                                mlops-rs-cluster --region us-central1
+                                mlops-rs-cluster --region us-east4
 
                             kubectl apply -f deployment.yaml
                         '''
