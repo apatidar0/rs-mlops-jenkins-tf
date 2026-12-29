@@ -1,0 +1,24 @@
+2026-12-29 12:18:19,400 - INFO - DataProcessing Intialized
+2026-12-29 12:18:20,493 - INFO - Data loaded sucesfully for Data Processing
+2026-12-29 12:18:21,079 - INFO - Filtered users sucesfully...
+2026-12-29 12:18:22,852 - INFO - Scalind done for Processing 
+2026-12-29 12:18:23,106 - INFO - Encoding done for Users and Anime
+2026-12-29 12:18:23,767 - INFO - Data splitted sucesfullyy
+2026-12-29 12:18:23,791 - INFO - user2user_encoded saved sucesfully in processed directory
+2026-12-29 12:18:23,809 - INFO - user2user_decoded saved sucesfully in processed directory
+2026-12-29 12:18:23,885 - INFO - anim2anime_encoded saved sucesfully in processed directory
+2026-12-29 12:18:23,966 - INFO - anim2anime_decoded saved sucesfully in processed directory
+2026-12-29 12:18:31,625 - INFO - ALl the training testing data as well as rating_df is saved now..
+2026-12-29 12:19:06,439 - INFO - DF AND SYNOPSIS_Df saved sucesfullyy...
+2026-12-29 12:19:06,445 - INFO - Data Processing Pipeline Run sucesfully .... Congrats
+2026-12-29 12:19:10,436 - INFO - Model Training & COMET ML initialized..
+2026-12-29 12:19:10,962 - INFO - Data loaded sucesfully for Model Trainig
+2026-12-29 12:19:11,107 - INFO - Succesfully read the YAML file
+2026-12-29 12:19:11,107 - INFO - Loaded configuration from config.yaml
+2026-12-29 12:19:11,918 - INFO - Model created sucesfully....
+2026-12-29 12:20:45,143 - INFO - Model training Completedd.....
+2026-12-29 12:20:45,148 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-12-29 12:20:45,261 - INFO - Model saved to artifacts/model\model.h5
+2026-12-29 12:20:45,261 - INFO - Extracting weights for user_embedding
+2026-12-29 12:20:45,288 - INFO - Extracting weights for anime_embedding
+2026-12-29 12:20:45,307 - INFO - User and Anime weights saved sucesfully....
