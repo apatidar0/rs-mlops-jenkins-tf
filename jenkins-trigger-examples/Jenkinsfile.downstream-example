@@ -1,0 +1,15 @@
+// Separate Pipeline job named mlops-deploy-job
+pipeline {
+    agent any
+    parameters {
+        string(name: 'IMAGE_TAG', defaultValue: 'latest', description: 'Image tag to deploy')
+    }
+    stages {
+        stage('Show deployment request') {
+            steps {
+                echo "Received image tag: ${params.IMAGE_TAG}"
+                // Add deployment steps here.
+            }
+        }
+    }
+}
